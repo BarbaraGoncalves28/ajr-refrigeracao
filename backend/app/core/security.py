@@ -1,3 +1,4 @@
+
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
@@ -21,7 +22,10 @@ def verify_password(
     return password_hash.verify(plain_password, hashed_password)
 
 
-def create_access_token(subject: str) -> str:
+def create_access_token(
+    subject: str,
+    token_type: str | None = None,
+) -> str:
     expires_at = datetime.now(timezone.utc) + timedelta(
         minutes=settings.ACCESS_TOKEN_EXPIRE_MINUTES
     )
@@ -30,6 +34,9 @@ def create_access_token(subject: str) -> str:
         "sub": subject,
         "exp": expires_at,
     }
+
+    if token_type is not None:
+        payload["type"] = token_type
 
     return jwt.encode(
         payload,

@@ -26,3 +26,9 @@ class Customer(TimestampMixin, Base):
     equipment: Mapped[list["Equipment"]] = relationship(
         back_populates="customer",
     )
+
+    account: Mapped["CustomerAccount | None"] = relationship(
+        back_populates="customer",
+        uselist=False,
+        cascade="all, delete-orphan",
+    )

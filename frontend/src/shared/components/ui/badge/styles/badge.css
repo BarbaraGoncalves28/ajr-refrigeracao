@@ -1,0 +1,58 @@
+.ui-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.ui-badge--sm {
+  min-height: 22px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+
+.ui-badge--md {
+  min-height: 26px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+
+.ui-badge--success {
+  color: #16865B;
+  background: #E8F6EF;
+}
+
+.ui-badge--warning {
+  color: #94600F;
+  background: #FFF6E5;
+}
+
+.ui-badge--danger {
+  color: #C53030;
+  background: #FDECEC;
+}
+
+.ui-badge--info {
+  color: #1769AA;
+  background: #EAF3FB;
+}
+
+.ui-badge--neutral {
+  color: #64748B;
+  background: #F1F5F9;
+}
+
+.ui-badge__indicator {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: currentColor;
+}

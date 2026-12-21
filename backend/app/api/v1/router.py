@@ -1,7 +1,9 @@
+
 from fastapi import APIRouter
 
 from app.modules.appointments.routes import router as appointments_router
 from app.modules.auth.routes import router as auth_router
+from app.modules.customer_auth.routes import router as customer_auth_router
 from app.modules.customers.routes import router as customers_router
 from app.modules.equipment.routes import router as equipment_router
 from app.modules.maintenance.routes import router as maintenance_router
@@ -16,8 +18,8 @@ from app.modules.work_orders.routes import router as work_orders_router
 
 api_router = APIRouter()
 
-
 api_router.include_router(auth_router)
+api_router.include_router(customer_auth_router)
 api_router.include_router(customers_router)
 api_router.include_router(equipment_router)
 api_router.include_router(service_requests_public_router)

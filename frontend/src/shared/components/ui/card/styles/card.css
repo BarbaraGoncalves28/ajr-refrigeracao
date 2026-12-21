@@ -1,0 +1,126 @@
+.ui-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 2px rgb(16 42 67 / 5%);
+}
+
+.ui-card--default {
+  background: #FFFFFF;
+}
+
+.ui-card--metric {
+  background: #FFFFFF;
+}
+
+.ui-card--interactive {
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+.ui-card--interactive:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 12px rgb(16 42 67 / 8%);
+}
+
+.ui-card--interactive:focus-visible {
+  outline: 3px solid rgb(33 133 197 / 25%);
+  outline-offset: 2px;
+}
+
+.ui-card--status {
+  border-left: 4px solid #1769AA;
+}
+
+.ui-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px 0;
+}
+
+.ui-card__heading {
+  min-width: 0;
+}
+
+.ui-card__title {
+  margin: 0;
+  color: #172B3A;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.ui-card__description {
+  margin: 4px 0 0;
+  color: #8291A2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ui-card__header-action {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.ui-card__content {
+  padding: 20px 24px;
+}
+
+.ui-card__header + .ui-card__content {
+  padding-top: 16px;
+}
+
+.ui-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+.ui-card--compact .ui-card__header {
+  padding: 16px 20px 0;
+}
+
+.ui-card--compact .ui-card__content {
+  padding: 16px 20px;
+}
+
+.ui-card--compact .ui-card__footer {
+  padding: 12px 20px;
+}
+
+@media (max-width: 639px) {
+  .ui-card__header {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .ui-card__content {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .ui-card__footer {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-card--interactive {
+    transition: none;
+  }
+}

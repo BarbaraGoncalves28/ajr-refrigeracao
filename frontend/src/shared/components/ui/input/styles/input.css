@@ -1,0 +1,124 @@
+.ui-input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.ui-input-field__label {
+  color: #263B4D;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ui-input-field__required {
+  margin-left: 3px;
+  color: #C53030;
+}
+
+.ui-input-field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.ui-input-field__input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  outline: none;
+  background: #FFFFFF;
+  color: #172B3A;
+  font-family: inherit;
+  font-size: 14px;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+.ui-input-field__input::placeholder {
+  color: #9AA7B5;
+}
+
+.ui-input-field__input:hover:not(:disabled):not(:read-only) {
+  border-color: #94A3B8;
+}
+
+.ui-input-field__input:focus {
+  border-color: #2185C5;
+  box-shadow: 0 0 0 3px rgb(33 133 197 / 12%);
+}
+
+.ui-input-field__input:disabled {
+  background: #F1F5F9;
+  color: #8291A2;
+  cursor: not-allowed;
+}
+
+.ui-input-field__input:read-only {
+  background: #F8FAFC;
+  cursor: default;
+}
+
+.ui-input-field__input--with-left-icon {
+  padding-left: 40px;
+}
+
+.ui-input-field__input--with-right-icon {
+  padding-right: 40px;
+}
+
+.ui-input-field__icon {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8291A2;
+  pointer-events: none;
+}
+
+.ui-input-field__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ui-input-field__icon--left {
+  left: 12px;
+}
+
+.ui-input-field__icon--right {
+  right: 12px;
+}
+
+.ui-input-field__input--error {
+  border-color: #C53030;
+}
+
+.ui-input-field__input--error:focus {
+  border-color: #C53030;
+  box-shadow: 0 0 0 3px rgb(197 48 48 / 12%);
+}
+
+.ui-input-field__helper {
+  color: #8291A2;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.ui-input-field__error {
+  color: #C53030;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-input-field__input {
+    transition: none;
+  }
+}

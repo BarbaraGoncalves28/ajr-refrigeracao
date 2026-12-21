@@ -1,0 +1,67 @@
+.ui-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.ui-alert--success {
+  color: #16865B;
+  background: #E8F6EF;
+  border-color: #C5E9D5;
+}
+
+.ui-alert--info {
+  color: #1769AA;
+  background: #EAF3FB;
+  border-color: #C9E0F2;
+}
+
+.ui-alert--warning {
+  color: #94600F;
+  background: #FFF6E5;
+  border-color: #F1DFB7;
+}
+
+.ui-alert--danger {
+  color: #C53030;
+  background: #FDECEC;
+  border-color: #F3CCCC;
+}
+
+.ui-alert__icon {
+  display: flex;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ui-alert__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ui-alert__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.ui-alert__title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ui-alert__description {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ui-alert__action {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}

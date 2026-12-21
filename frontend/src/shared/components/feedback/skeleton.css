@@ -1,0 +1,46 @@
+.ui-skeleton {
+  display: block;
+  width: 100%;
+  min-height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    #EDF1F5 25%,
+    #F6F8FA 50%,
+    #EDF1F5 75%
+  );
+  background-size: 200% 100%;
+  animation: ui-skeleton-loading 1.5s ease-in-out infinite;
+}
+
+.ui-skeleton--text {
+  height: 12px;
+}
+
+.ui-skeleton--title {
+  width: 55%;
+  height: 20px;
+}
+
+.ui-skeleton--avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.ui-skeleton--card {
+  min-height: 120px;
+  border-radius: 12px;
+}
+
+@keyframes ui-skeleton-loading {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-skeleton {
+    animation: none;
+  }
+}

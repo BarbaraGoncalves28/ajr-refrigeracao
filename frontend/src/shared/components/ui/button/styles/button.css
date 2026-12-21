@@ -1,0 +1,134 @@
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.ui-button:focus-visible {
+  outline: 3px solid rgb(33 133 197 / 25%);
+  outline-offset: 2px;
+}
+
+.ui-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.ui-button--sm {
+  min-height: 32px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.ui-button--md {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.ui-button--lg {
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+.ui-button--primary {
+  color: #FFFFFF;
+  background: #1769AA;
+}
+
+.ui-button--primary:hover:not(:disabled) {
+  background: #163B5C;
+}
+
+.ui-button--secondary {
+  color: #102A43;
+  background: #E6F2FA;
+}
+
+.ui-button--secondary:hover:not(:disabled) {
+  background: #D5E9F7;
+}
+
+.ui-button--outline {
+  color: #1769AA;
+  background: #FFFFFF;
+  border-color: #CBD5E1;
+}
+
+.ui-button--outline:hover:not(:disabled) {
+  background: #F1F7FC;
+  border-color: #1769AA;
+}
+
+.ui-button--ghost {
+  color: #526477;
+  background: transparent;
+}
+
+.ui-button--ghost:hover:not(:disabled) {
+  color: #102A43;
+  background: #F1F5F9;
+}
+
+.ui-button--danger {
+  color: #FFFFFF;
+  background: #C53030;
+}
+
+.ui-button--danger:hover:not(:disabled) {
+  background: #9B2525;
+}
+
+.ui-button--full-width {
+  width: 100%;
+}
+
+.ui-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ui-button__icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ui-button__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: ui-button-spin 650ms linear infinite;
+}
+
+@keyframes ui-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-button {
+    transition: none;
+  }
+
+  .ui-button__spinner {
+    animation-duration: 2s;
+  }
+}
